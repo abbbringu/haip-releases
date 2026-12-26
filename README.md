@@ -18,11 +18,10 @@ Ladda ner `.dmg`-filen under **Assets** på den senaste releasen.
 2. Dra **HAIP** till mappen **Program (Applications)**.
    - Har du redan en äldre version installerad? Klicka **Ersätt** — alla dina resultat, din plan och dina inställningar finns kvar automatiskt.
 3. Öppna **HAIP** från Program eller Spotlight.
+   - **Första gången:** Om macOS visar en varning om okänd utvecklare, öppna **Systeminställningar → Integritet och säkerhet** och klicka **Öppna ändå** (eller kör `xattr -cr /Applications/HAIP.app` i Terminal).
 
 ---
 
-## Automatiska uppdateringar
+## Uppdateringar
 
-Från och med version **0.7.1** uppdaterar HAIP sig automatiskt. När en ny version släpps laddas den ner i bakgrunden och du får en knapp i appen för att starta om till den nya versionen.
-
-Du kan också söka efter uppdateringar manuellt under **Inställningar**.
+Nya versioner publiceras alltid här under [Releases](https://github.com/abbbringu/haip-releases/releases/latest).
